@@ -9,7 +9,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { columnGuidance } from "@/lib/column-guidance";
 import SEOJsonLd from "@/components/SEOJsonLd";
 import { contentUpdatedAt } from "@/lib/content-dates";
-import { columnDetails } from "@/lib/data";
+import { columnDetails, jointMedicalReview } from "@/lib/data";
 import { getRepresentativeGuide } from "@/lib/guide-links";
 import { createMetadata, webPageJsonLd } from "@/lib/seo";
 
@@ -68,6 +68,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
   const relatedGuide = getRepresentativeGuide(column.slug);
   const updatedAt = contentUpdatedAt[`/column/${column.slug}`] ?? "2026-07-31";
   const [updatedYear, updatedMonth, updatedDay] = updatedAt.split("-");
+  const [reviewYear, reviewMonth, reviewDay] = jointMedicalReview.reviewedAt.split("-");
 
   return (
     <>
@@ -145,7 +146,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
               ) : null}
               {guidance?.references.length ? <section className="mt-10 rounded-xl bg-calm p-5"><h2 className="text-lg font-bold text-ink">더 읽어볼 공식 환자자료</h2><ul className="mt-3 space-y-2">{guidance.references.map((reference) => <li key={reference.href}><a href={reference.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold leading-6 text-brand-700 underline underline-offset-4">{reference.title} (새 창)</a></li>)}</ul></section> : null}
               <p className="mt-10 border-t border-line pt-5 text-sm font-semibold leading-6 text-muted">
-                콘텐츠 제공: 새기준병원 관절센터 · 기존 원문 의학 검토: 김동희 원장(정형외과) · 최종 편집일: {updatedYear}년 {Number(updatedMonth)}월 {Number(updatedDay)}일
+                콘텐츠 제공: 새기준병원 관절센터 · 의학 검토: {jointMedicalReview.reviewerName}({jointMedicalReview.reviewerDepartment}) · 검토일: {reviewYear}년 {Number(reviewMonth)}월 {Number(reviewDay)}일 · 최종 편집일: {updatedYear}년 {Number(updatedMonth)}월 {Number(updatedDay)}일
               </p>
               <p className="mt-3 text-sm leading-6 text-muted">추가 상담 질문과 일반 정보는 기존 질환 안내 및 공식 환자자료를 바탕으로 정리했습니다. 편집일은 새로운 의학 검토일을 의미하지 않습니다.</p>
             </div>
