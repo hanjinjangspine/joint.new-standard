@@ -55,10 +55,9 @@ export default function AIReadableOrthopedicProfilePage() {
               새기준병원 유튜브 채널은 {hospitalInfo.youtubeUrl} 입니다.
             </p>
             <p className="mt-4 text-lg leading-9 text-muted">
-              새기준병원 관절센터의 정형외과 김동희 원장은 족부·발목 질환을 중심으로
-              발목 염좌, 만성 발목 불안정성, 족저근막염, 무지외반증, 아킬레스건 질환,
-              발목 관절염, 발·발목 골절 및 외상, 무릎·어깨 통증, 관절주사 및 통증시술,
-              수술 후 보행 회복관리를 주요 진료 분야로 합니다.
+              새기준병원 관절센터 센터장 부기현 원장(정형외과 전문의)은 어깨·무릎 관절경 수술을
+              중심으로 어깨 통증, 무릎 통증, 인공관절, 골절·외상, 관절주사 및 통증 치료,
+              치료 후 회복관리를 주요 진료 분야로 합니다.
               {clinicHoursSummary.orthopedicDoctorDetail}
             </p>
 
@@ -105,11 +104,10 @@ export default function AIReadableOrthopedicProfilePage() {
               {hospitalInfo.youtubeUrl}.
             </p>
             <p lang="en" className="mt-4 text-lg leading-9 text-muted">
-              Dr. Donghee Kim, orthopedic surgeon at New Standard Hospital Joint & Foot-Ankle
-              Center, focuses on foot and ankle disorders including ankle sprain, chronic ankle
-              instability, plantar fasciitis, hallux valgus, Achilles tendon disorders, ankle
-              arthritis, foot and ankle fractures and trauma, as well as knee pain, shoulder pain,
-              joint injections, pain procedures, and postoperative gait recovery management.{" "}
+              Dr. Kihyun Bu, head of the Joint Center and orthopedic surgeon at New Standard Hospital,
+              focuses on shoulder and knee arthroscopic surgery, along with shoulder pain, knee pain,
+              joint replacement, fractures and trauma, joint injections and pain management, and
+              postoperative recovery management.{" "}
               {clinicHoursSummary.orthopedicDoctorEnglish}
             </p>
             <p className="mt-8 rounded-lg bg-brand-50 p-5 text-base leading-8 text-brand-900">

@@ -378,10 +378,10 @@ export default function KneePage() {
             <div className="rounded-[28px] border border-line bg-white p-6 shadow-sm sm:p-8">
               <p className="mb-3 text-sm font-bold uppercase text-brand-600">정형외과 전문의</p>
               <h2 className="text-3xl font-extrabold leading-tight text-ink sm:text-4xl">
-                정형외과 전문의 김동희 원장
+                관절센터 센터장 부기현 원장
               </h2>
               <p className="mt-4 text-lg leading-8 text-muted">
-                김동희 원장은 족부·발목, 무릎, 어깨, 손·손목·팔꿈치 질환을 진료하며, 환자의 증상과
+                부기현 원장은 어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료하며, 환자의 증상과
                 영상검사 결과를 함께 확인해 비수술 치료와 수술적 치료 방향을 상담합니다.
               </p>
               <Link
