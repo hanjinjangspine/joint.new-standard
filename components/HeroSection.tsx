@@ -4,12 +4,12 @@ import { CalendarCheck, ExternalLink, MapPin } from "lucide-react";
 import { doctorProfile } from "@/lib/data";
 
 const heroBadges = [
-  "족부·발목 진료",
-  "무릎 통증",
+  "어깨 관절경",
+  "무릎 관절경",
   "어깨 통증",
-  "손·손목·팔꿈치",
-  "관절내시경",
+  "무릎 통증",
   "인공관절",
+  "골절·외상",
   "재활 연계"
 ];
 
