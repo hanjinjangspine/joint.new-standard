@@ -10,7 +10,6 @@ import {
   Stethoscope
 } from "lucide-react";
 import Breadcrumb from "@/components/Breadcrumb";
-import NewDoctorAnnouncement from "@/components/NewDoctorAnnouncement";
 import ResponsiveHeroMedia from "@/components/ResponsiveHeroMedia";
 import SEOJsonLd from "@/components/SEOJsonLd";
 import { SITE_URL } from "@/lib/data";
@@ -35,13 +34,13 @@ const heroActions = [
 ];
 
 const specialtyItems = [
-  "족부·발목 질환",
-  "무릎 통증",
   "어깨 통증",
-  "손·손목·팔꿈치 질환",
-  "하지정렬·보행균형",
-  "관절내시경",
+  "무릎 통증",
+  "어깨 관절경 수술",
+  "무릎 관절경 수술",
   "인공관절",
+  "골절·외상",
+  "관절주사·통증 치료",
   "관절 비수술 치료"
 ];
 
@@ -139,11 +138,11 @@ const surgeryDecisionFaq = [
 ];
 
 export const metadata: Metadata = createMetadata({
-  title: "김동희 원장 | 새기준병원 관절센터",
+  title: "부기현 원장 | 새기준병원 관절센터",
   description:
-    "새기준병원 관절센터 김동희 원장은 족부·발목, 무릎, 어깨, 손·손목·팔꿈치 질환의 증상과 진찰 소견, 필요한 영상검사 결과를 종합해 비수술 치료부터 수술까지 상담합니다.",
+    "새기준병원 관절센터 센터장 부기현 원장은 어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료하며, 증상과 진찰 소견, 필요한 영상검사 결과를 종합해 비수술 치료부터 수술까지 상담합니다.",
   path: "/doctor",
-  keywords: ["김동희 원장", "새기준병원 관절센터", "용인 정형외과", "족부 발목", "무릎 어깨 손목 통증"]
+  keywords: ["부기현 원장", "새기준병원 관절센터", "용인 정형외과", "어깨 무릎 관절경", "인공관절", "골절 외상"]
 });
 
 function faqJsonLd() {
@@ -169,9 +168,9 @@ export default function DoctorPage() {
     <>
       <SEOJsonLd
         data={webPageJsonLd({
-          title: "김동희 원장 | 새기준병원 관절센터",
+          title: "부기현 원장 | 새기준병원 관절센터",
           description:
-            "새기준병원 관절센터 김동희 원장은 족부·발목, 무릎, 어깨, 손·손목·팔꿈치 질환의 증상과 진찰 소견, 필요한 영상검사 결과를 종합해 비수술 치료부터 수술까지 상담합니다.",
+            "새기준병원 관절센터 센터장 부기현 원장은 어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료하며, 증상과 진찰 소견, 필요한 영상검사 결과를 종합해 비수술 치료부터 수술까지 상담합니다.",
           path: "/doctor"
         })}
       />
@@ -179,18 +178,18 @@ export default function DoctorPage() {
       <section className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
         <div className="nsh-responsive-hero__grid mx-auto grid items-center">
           <div className="nsh-responsive-hero__copy">
-            <Breadcrumb items={[{ label: "김동희 원장" }]} />
+            <Breadcrumb items={[{ label: "부기현 원장" }]} />
             <p className="mt-7 text-xs font-extrabold uppercase tracking-[0.12em] text-brand-600">
               Orthopedic Surgeon
             </p>
             <h1 className="mt-3 max-w-4xl text-3xl font-extrabold leading-[1.2] tracking-[-0.01em] text-ink sm:text-4xl lg:text-5xl">
-              정형외과 전문의 김동희 원장
+              관절센터 센터장 부기현 원장
             </h1>
             <p className="mt-5 max-w-3xl text-xl font-extrabold leading-8 text-brand-800 sm:text-2xl">
-              족부·발목부터 무릎·어깨·손·손목·팔꿈치 통증까지 진료합니다
+              어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료합니다
             </p>
             <p className="mt-4 max-w-3xl text-lg leading-8 text-muted sm:text-xl">
-              김동희 원장은 족부·발목, 무릎, 어깨, 손·손목·팔꿈치 질환을 진료하며, 환자의 증상과
+              부기현 원장은 어깨·무릎 관절경 수술, 인공관절, 골절·외상을 진료하며, 환자의 증상과
               진찰 소견, X-ray·MRI 등 영상검사 결과를 함께 확인해 치료 방향을 상담합니다.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -214,16 +213,16 @@ export default function DoctorPage() {
           </div>
           <div className="nsh-responsive-hero__media-column">
             <ResponsiveHeroMedia
-              src="/images/doctors/orthopedic-doctor.png"
-              alt="새기준병원 관절센터 김동희 원장"
-              width={490}
-              height={671}
+              src="/images/doctors/bu-kihyun-profile.jpg"
+              alt="새기준병원 관절센터 부기현 원장"
+              width={1600}
+              height={2000}
               priority
             />
             <aside className="hidden rounded-2xl border border-brand-100 bg-white p-5 shadow-card sm:block">
             <p className="text-sm font-extrabold text-brand-600">진료 분야</p>
             <div className="mt-4 flex flex-wrap gap-2">
-              {["족부·발목", "무릎", "어깨", "손·손목·팔꿈치", "하지 정렬", "관절 치료"].map((item) => (
+              {["어깨", "무릎", "관절경", "인공관절", "골절·외상", "관절 치료"].map((item) => (
                 <span
                   key={item}
                   className="whitespace-nowrap rounded-full border border-brand-100 bg-brand-50 px-3 py-2 text-sm font-bold text-brand-800"
@@ -239,8 +238,6 @@ export default function DoctorPage() {
           </div>
         </div>
       </section>
-
-      <NewDoctorAnnouncement />
 
       <main>
         <section className="px-4 py-16 sm:px-6 lg:px-8">
@@ -301,7 +298,7 @@ export default function DoctorPage() {
               수술부터 결정하지 않습니다
             </h2>
             <p className="mt-4 max-w-5xl text-lg leading-8 text-muted">
-              관절 통증은 같은 부위라도 원인이 다를 수 있습니다. 김동희 원장은 진찰과 영상검사를 함께
+              관절 통증은 같은 부위라도 원인이 다를 수 있습니다. 부기현 원장은 진찰과 영상검사를 함께
               확인해 약물치료, 주사치료, 체외충격파, 재활치료 등 비수술 치료 가능성과 필요한 경우의
               수술적 치료 가능성을 환자 상태에 따라 상담합니다.
             </p>
@@ -349,7 +346,7 @@ export default function DoctorPage() {
                   href="/doctor"
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-brand-800 px-5 py-3 text-base font-extrabold text-white transition hover:bg-brand-900 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2"
                 >
-                  김동희 원장 진료 안내
+                  부기현 원장 진료 안내
                   <ArrowRight aria-hidden="true" size={18} />
                 </Link>
                 <Link

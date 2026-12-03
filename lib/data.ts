@@ -74,9 +74,9 @@ export const clinicHoursSummary = {
   orthopedicDoctor:
     "월-금 오전·오후 진료 / 토요일 순환진료 / 일요일 휴진",
   orthopedicDoctorDetail:
-    "김동희 원장 진료시간은 월-금 오전·오후 진료, 토요일 순환진료, 일요일 휴진입니다. 진료 일정은 병원 상황에 따라 변경될 수 있으므로 내원 전 대표전화 031-328-0333으로 확인해 주세요.",
+    "부기현 원장 진료시간은 월-금 오전·오후 진료, 토요일 순환진료, 일요일 휴진입니다. 진료 일정은 병원 상황에 따라 변경될 수 있으므로 내원 전 대표전화 031-328-0333으로 확인해 주세요.",
   orthopedicDoctorEnglish:
-    "Dr. Donghee Kim's outpatient schedule is Monday to Friday morning and afternoon clinics, Saturday rotating clinic, and Sunday off. The schedule may change depending on hospital operations, so patients should confirm by calling 031-328-0333 before visiting."
+    "Dr. Kihyun Bu's outpatient schedule is Monday to Friday morning and afternoon clinics, Saturday rotating clinic, and Sunday off. The schedule may change depending on hospital operations, so patients should confirm by calling 031-328-0333 before visiting."
 };
 
 export const doctorSchedules = [
@@ -96,6 +96,19 @@ export const doctorSchedules = [
   {
     name: "홍현진 원장",
     department: "신경외과",
+    schedule: {
+      monday: ["오전 진료", "오후 진료"],
+      tuesday: ["오전 진료", "오후 진료"],
+      wednesday: ["오전 진료", "오후 진료"],
+      thursday: ["오전 진료", "오후 진료"],
+      friday: ["오전 진료", "오후 진료"],
+      saturday: ["순환진료"],
+      sunday: ["휴진"]
+    }
+  },
+  {
+    name: "부기현 원장",
+    department: "정형외과",
     schedule: {
       monday: ["오전 진료", "오후 진료"],
       tuesday: ["오전 진료", "오후 진료"],
@@ -328,9 +341,9 @@ export const treatmentCards = [
       "필요한 경우 족부·발목 수술적 치료 가능성, 관절내시경, 치료 후 보행 회복관리"
   },
   {
-    title: "김동희 원장 소개",
+    title: "부기현 원장 소개",
     href: "/doctor",
-    description: "족부·발목 질환을 중심으로 무릎·어깨 관절 통증까지 단계적으로 설명합니다."
+    description: "어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상 진료를 안내합니다."
   }
 ];
 
@@ -733,43 +746,36 @@ export const clinicPages: Record<string, ClinicPage> = {
 };
 
 export const orthopedicDoctor = {
-  name: "김동희 원장",
-  title: "정형외과 전문의",
-  imageSrc: "/images/doctors/orthopedic-doctor.png",
-  imageAlt: "새기준병원 정형외과 의료진 프로필 사진",
-  emphasis: "족부·발목 질환과 보행 문제를 중심으로, 무릎·어깨 통증과 관절질환까지 함께 진료합니다.",
+  name: "부기현 원장",
+  title: "관절센터 센터장 · 정형외과 전문의",
+  imageSrc: "/images/doctors/bu-kihyun-profile.jpg",
+  imageAlt: "새기준병원 관절센터 부기현 원장 프로필 사진",
+  emphasis: "어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료합니다.",
   specialties: [
-    "족부·발목 질환",
-    "족부·발목 수술 판단",
-    "무지외반증",
-    "발목 불안정증",
-    "발목 인대 손상",
-    "발목 관절내시경",
-    "무릎 통증",
+    "어깨 관절경 수술",
+    "무릎 관절경 수술",
     "어깨 통증",
-    "관절주사 및 통증시술",
-    "치료 후 보행 회복관리"
+    "무릎 통증",
+    "인공관절",
+    "골절·외상",
+    "관절주사 및 통증 치료",
+    "치료 후 회복관리"
   ],
   educationAndCareer: [
-    "전북대학교 의학전문대학원 의학과",
-    "전북대학교병원",
-    "전북대학교병원 정형외과",
-    "전북대학교 의과대학원 의학과",
-    "전북대학교병원 정형외과",
-    "전북소재 척추관절병원"
+    "제주대학교 의과대학 졸업",
+    "가톨릭대학교 서울성모병원 인턴 수료",
+    "가톨릭대학교 서울성모병원 정형외과 전공의 수료",
+    "정형외과 전문의"
   ],
   activities: [
-    "스포츠의학 인증 전문의",
     "대한정형외과학회 정회원",
-    "대한족부족관절학회 정회원",
-    "대한스포츠의학회 정회원",
     "대한슬관절학회 정회원",
-    "대한고관절학회 정회원",
-    "대한관절경학회 정회원",
-    "대한말초신경학회 정회원"
+    "대한견주관절학회 정회원",
+    "중국 인공슬관절 치환술 라이브 수술 연수",
+    "DJO 정형외과 라이브 수술 연수"
   ],
   philosophy:
-    "영상검사 결과만으로 치료 방향을 정하기보다 환자가 실제로 겪는 통증, 보행 제한, 생활 목표를 함께 확인하고, 비수술 치료부터 수술적 치료 가능성까지 단계적으로 설명합니다."
+    "영상검사 결과만으로 치료 방향을 정하기보다 환자가 실제로 겪는 통증, 관절 움직임 제한, 생활 목표를 함께 확인하고, 비수술 치료부터 수술적 치료 가능성까지 단계적으로 설명합니다."
 };
 
 export const doctorProfile = {

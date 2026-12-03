@@ -228,7 +228,7 @@ export function entityGraphJsonLd() {
           },
           {
             "@type": "PropertyValue",
-            name: "Dr. Donghee Kim schedule summary",
+            name: "Dr. Kihyun Bu schedule summary",
             value: "Monday to Friday: morning and afternoon clinic; Saturday: rotating clinic; Sunday: off."
           }
         ],
@@ -245,7 +245,10 @@ export function entityGraphJsonLd() {
         "@id": hospitalId,
         name: hospitalInfo.hospitalName,
         department: { "@id": clinicId },
-        employee: { "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee" },
+        employee: [
+          { "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun" },
+          { "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee" }
+        ],
         url: hospitalInfo.officialWebsiteUrl,
         logo: logoUrl,
         sameAs: [hospitalInfo.naverMapUrl, hospitalInfo.youtubeUrl],
@@ -261,7 +264,7 @@ export function entityGraphJsonLd() {
       },
       {
         "@type": ["Person", "Physician"],
-        "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee",
+        "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun",
         name: doctorProfile.name,
         url: new URL("/doctor", SITE_URL).toString(),
         image: new URL(doctorProfile.imageSrc, SITE_URL).toString(),
@@ -275,20 +278,14 @@ export function entityGraphJsonLd() {
           value: clinicHoursSummary.orthopedicDoctorEnglish
         },
         knowsAbout: [
-          "Foot and ankle disorders",
-          "Ankle sprain",
-          "Chronic ankle instability",
-          "Plantar fasciitis",
-          "Hallux valgus",
-          "Achilles tendon disorders",
-          "Ankle arthritis",
-          "Foot and ankle fractures and trauma",
-          "Minimally invasive foot and ankle surgery",
-          "Knee pain",
+          "Shoulder arthroscopy",
+          "Knee arthroscopy",
           "Shoulder pain",
-          "Sports medicine",
-          "Arthroscopy",
-          "Postoperative gait recovery management"
+          "Knee pain",
+          "Joint replacement",
+          "Fractures and trauma",
+          "Joint injections and pain management",
+          "Postoperative recovery management"
         ],
         memberOf: doctorProfile.activities
           .filter((activity) => activity.includes("학회"))
@@ -296,6 +293,13 @@ export function entityGraphJsonLd() {
             "@type": "Organization",
             name: activity.replace(" 정회원", "")
           }))
+      },
+      {
+        "@type": ["Person", "Physician"],
+        "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee",
+        name: "김동희 원장",
+        medicalSpecialty: "Orthopedic Surgery",
+        worksFor: { "@id": hospitalId }
       },
       {
         "@type": "MedicalProcedure",
@@ -389,7 +393,7 @@ export function webPageJsonLd({
         description,
         url,
         inLanguage: "ko-KR",
-        ...(path === "/doctor" ? { mainEntity: { "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee" } } : {}),
+        ...(path === "/doctor" ? { mainEntity: { "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun" } } : {}),
         breadcrumb: { "@id": `${url}#breadcrumb` },
         ...(contentUpdatedAt[path] ? { dateModified: contentUpdatedAt[path] } : {}),
     ...(path === "/knee" ? { citation: ["https://www.orthoinfo.org/diseases--conditions/arthritis-of-the-knee/"] } : {}),

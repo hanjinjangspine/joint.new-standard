@@ -69,7 +69,7 @@ const symptomLinks = [
   { label: "관절 비수술 치료", href: "/injection-pain" },
   { label: "최소침습 관절수술 판단", href: "/minimally-invasive-surgery" },
   { label: "회복관리", href: "/recovery" },
-  { label: "김동희 원장 소개", href: "/doctor" }
+  { label: "부기현 원장 소개", href: "/doctor" }
 ];
 
 const hospitalLinks = [

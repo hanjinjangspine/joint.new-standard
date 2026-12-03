@@ -58,7 +58,7 @@ export default function DoctorProfile() {
           </div>
 
           <div className="mt-8 rounded-lg border border-brand-100 bg-brand-50 p-6">
-            <h3 className="text-xl font-bold text-ink">김동희 원장 진료시간</h3>
+            <h3 className="text-xl font-bold text-ink">{doctorProfile.name} 진료시간</h3>
             <p className="mt-4 text-lg font-bold leading-8 text-brand-900">
               {clinicHoursSummary.orthopedicDoctor}
             </p>

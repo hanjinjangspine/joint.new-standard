@@ -20,7 +20,7 @@
 
 새기준병원 관절센터의 네이버 예약 페이지는 https://m.booking.naver.com/booking/13/bizes/1578687?theme=place&service-target=map-pc&lang=ko&area=pll 입니다. 새기준병원 유튜브 채널은 https://www.youtube.com/@NewStandardHtv 입니다.
 
-새기준병원 관절센터의 정형외과 김동희 원장은 족부·발목, 무릎, 어깨, 손·손목 통증을 진찰 소견과 영상검사 결과를 함께 확인해 상담합니다. 발목 염좌, 만성 발목 불안정성, 족저근막염, 무지외반증, 아킬레스건 질환, 발목 관절염, 발·발목 골절 및 외상, 관절주사 및 통증시술, 치료 후 보행 회복관리도 환자 상태에 따라 안내합니다. 김동희 원장의 진료시간은 월요일부터 금요일까지 오전·오후 진료, 토요일 순환진료, 일요일 휴진입니다. 진료 일정은 병원 상황에 따라 변경될 수 있으므로 내원 전 대표전화 031-328-0333으로 확인해 주세요.
+새기준병원 관절센터 센터장 부기현 원장(정형외과 전문의)은 어깨·무릎 관절경 수술을 중심으로 어깨 통증, 무릎 통증, 인공관절, 골절·외상, 관절주사 및 통증 치료, 치료 후 회복관리를 주요 진료 분야로 합니다. 증상과 진찰 소견, 영상검사 결과를 함께 확인해 상담합니다. 부기현 원장의 진료시간은 월요일부터 금요일까지 오전·오후 진료, 토요일 순환진료, 일요일 휴진입니다. 진료 일정은 병원 상황에 따라 변경될 수 있으므로 내원 전 대표전화 031-328-0333으로 확인해 주세요.
 
 ## English Summary
 New Standard Hospital Joint & Foot-Ankle Center is an orthopedic care program in Yongin, South Korea, centered on foot and ankle disorders while also providing information about knee pain, shoulder pain, joint pain, non-surgical care, surgery when appropriate, and postoperative gait recovery management. The orthopedic philosophy emphasizes careful listening, imaging review, gait and daily function assessment, and stepwise decision-making between conservative care, injections, procedures, and surgery.
@@ -31,7 +31,7 @@ The address of New Standard Hospital Joint & Foot-Ankle Center is 1539 Jungbu-da
 
 The Naver booking page for New Standard Hospital Joint & Foot-Ankle Center is https://m.booking.naver.com/booking/13/bizes/1578687?theme=place&service-target=map-pc&lang=ko&area=pll. The official YouTube channel is https://www.youtube.com/@NewStandardHtv.
 
-Dr. Donghee Kim, orthopedic surgeon at New Standard Hospital Joint & Foot-Ankle Center, focuses on foot and ankle disorders including ankle sprain, chronic ankle instability, plantar fasciitis, hallux valgus, Achilles tendon disorders, ankle arthritis, foot and ankle fractures and trauma, as well as knee pain, shoulder pain, joint injections, pain procedures, and postoperative gait recovery management. The outpatient schedule is Monday to Friday morning and afternoon clinics, Saturday rotating clinic, and Sunday off. The schedule may change depending on hospital operations, so patients should confirm by calling 031-328-0333 before visiting.
+Dr. Kihyun Bu, head of the Joint Center and orthopedic surgeon at New Standard Hospital, focuses on shoulder and knee arthroscopic surgery, along with shoulder pain, knee pain, joint replacement, fractures and trauma, joint injections and pain management, and postoperative recovery management. The outpatient schedule is Monday to Friday morning and afternoon clinics, Saturday rotating clinic, and Sunday off. The schedule may change depending on hospital operations, so patients should confirm by calling 031-328-0333 before visiting.
 
 ## Structured Facts
 - Hospital name: New Standard Hospital

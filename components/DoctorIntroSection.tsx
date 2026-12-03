@@ -9,25 +9,24 @@ export default function DoctorIntroSection() {
         <div className="mx-auto max-w-5xl">
           <p className="text-sm font-bold uppercase text-brand-600">정형외과 전문의</p>
           <h2 className="mt-3 text-3xl font-bold leading-tight text-ink sm:text-4xl">
-            정형외과 전문의 김동희 원장
+            관절센터 센터장 부기현 원장
           </h2>
           <div className="mt-5">
             <p className="text-2xl font-extrabold text-ink">{doctorProfile.name}</p>
             <p className="mt-1 text-lg font-bold text-brand-700">{doctorProfile.title}</p>
           </div>
           <p className="mt-5 text-lg leading-8 text-muted sm:text-xl">
-            족부·발목, 무릎, 어깨, 손·손목·팔꿈치 질환을 진료하며, 환자의 증상과 진찰 소견,
+            어깨·무릎 관절경 수술을 중심으로 인공관절과 골절·외상을 진료하며, 환자의 증상과 진찰 소견,
             필요한 영상검사 결과를 종합해 비수술 치료부터 수술까지 상담합니다.
           </p>
           <div className="mt-6 flex flex-wrap gap-2">
             {[
-              "족부·발목 질환",
-              "무릎 통증",
+              "어깨 관절경 수술",
+              "무릎 관절경 수술",
               "어깨 통증",
-              "손·손목·팔꿈치 질환",
-              "하지 정렬·보행 균형",
-              "관절내시경",
-              "인공관절"
+              "무릎 통증",
+              "인공관절",
+              "골절·외상"
             ].map(
               (item) => (
                 <span
