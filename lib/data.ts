@@ -778,6 +778,14 @@ export const orthopedicDoctor = {
     "영상검사 결과만으로 치료 방향을 정하기보다 환자가 실제로 겪는 통증, 관절 움직임 제한, 생활 목표를 함께 확인하고, 비수술 치료부터 수술적 치료 가능성까지 단계적으로 설명합니다."
 };
 
+/** 관절센터 칼럼·환자안내 의학 검토 정보. 2026-12-03 원장 확인: 부기현 원장 재검토 완료. */
+export const jointMedicalReview = {
+  reviewerName: "부기현 원장",
+  reviewerDepartment: "정형외과",
+  reviewerId: "https://joint.new-standard.co.kr/doctor#bu-kihyun",
+  reviewedAt: "2026-12-03"
+};
+
 export const doctorProfile = {
   ...orthopedicDoctor,
   fields: orthopedicDoctor.specialties
