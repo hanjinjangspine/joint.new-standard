@@ -15,7 +15,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import PatientGuideIllustrationGallery from "@/components/PatientGuideIllustrationGallery";
 import ResponsiveHeroMedia from "@/components/ResponsiveHeroMedia";
 import SEOJsonLd from "@/components/SEOJsonLd";
-import { SITE_URL } from "@/lib/data";
+import { SITE_URL, jointMedicalReview } from "@/lib/data";
 import { getPatientGuideIllustrations } from "@/lib/patient-guide-illustrations";
 import { contentUpdatedAt } from "@/lib/content-dates";
 import { getGuideLinks, getHubLink } from "@/lib/guide-links";
@@ -41,8 +41,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 function guideJsonLd(guide: NonNullable<ReturnType<typeof getPatientGuide>>) {
   const url = new URL(`/patient-guides/${guide.slug}`, SITE_URL).toString();
-  const lastReviewed = guide.reviewedAt ?? "2026-07-31";
-  const dateModified = contentUpdatedAt[`/patient-guides/${guide.slug}`] ?? lastReviewed;
+  const publishedAt = guide.reviewedAt ?? "2026-07-31";
+  const lastReviewed = jointMedicalReview.reviewedAt;
+  const dateModified = [contentUpdatedAt[`/patient-guides/${guide.slug}`] ?? publishedAt, lastReviewed].sort().at(-1);
   const links = getGuideLinks(guide.slug, guide.clinicPath);
   const imageObjects = getPatientGuideIllustrations(guide.slug).map((illustration) => ({
     "@type": "ImageObject",
@@ -63,7 +64,7 @@ function guideJsonLd(guide: NonNullable<ReturnType<typeof getPatientGuide>>) {
         description: guide.video.description,
         thumbnailUrl: new URL(guide.video.poster, SITE_URL).toString(),
         contentUrl: new URL(guide.video.mp4, SITE_URL).toString(),
-        uploadDate: lastReviewed,
+        uploadDate: publishedAt,
         duration: guide.video.duration,
         inLanguage: "ko-KR",
         transcript: guide.video.transcript.join(" ")
@@ -83,11 +84,11 @@ function guideJsonLd(guide: NonNullable<ReturnType<typeof getPatientGuide>>) {
         audience: { "@type": "Patient" },
         isPartOf: { "@id": `${SITE_URL}#website` },
         about: [{ "@type": "MedicalCondition", name: guide.title }],
-        datePublished: lastReviewed,
+        datePublished: publishedAt,
         dateModified,
         author: { "@id": "https://new-standard.co.kr/#hospital" },
         publisher: { "@id": "https://new-standard.co.kr/#hospital" },
-        reviewedBy: { "@id": "https://joint.new-standard.co.kr/doctor#kim-donghee" },
+        reviewedBy: { "@id": jointMedicalReview.reviewerId },
         lastReviewed,
         relatedLink: [
           new URL(guide.clinicPath, SITE_URL).toString(),
@@ -149,7 +150,7 @@ export default async function PatientGuideDetailPage({ params }: PageProps) {
   const procedureIllustrations = allIllustrations.filter(
     (illustration) => illustration.placement === "procedure"
   );
-  const reviewedAt = guide.reviewedAt ?? "2026-07-31";
+  const reviewedAt = jointMedicalReview.reviewedAt;
   const hubLink = getHubLink(guide.clinicPath);
   const guideLinks = getGuideLinks(guide.slug, guide.clinicPath);
   const [reviewedYear, reviewedMonth, reviewedDay] = reviewedAt.split("-");
@@ -170,7 +171,7 @@ export default async function PatientGuideDetailPage({ params }: PageProps) {
               </h1>
               <p className="mt-5 max-w-4xl text-lg leading-8 text-muted sm:text-xl">{guide.lead}</p>
               <p className="mt-4 text-sm font-semibold text-brand-800">
-                의학적 검토: 김동희 원장(정형외과) · 최근 검토일: {reviewedYear}년 {Number(reviewedMonth)}월 {Number(reviewedDay)}일
+                의학적 검토: {jointMedicalReview.reviewerName}({jointMedicalReview.reviewerDepartment}) · 최근 검토일: {reviewedYear}년 {Number(reviewedMonth)}월 {Number(reviewedDay)}일
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <Link
