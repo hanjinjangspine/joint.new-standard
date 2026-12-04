@@ -246,8 +246,7 @@ export function entityGraphJsonLd() {
         name: hospitalInfo.hospitalName,
         department: { "@id": clinicId },
         employee: [
-          { "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun" },
-          { "@id": "https://joint.new-standard.co.kr/doctor#former-clinician" }
+          { "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun" }
         ],
         url: hospitalInfo.officialWebsiteUrl,
         logo: logoUrl,
@@ -293,13 +292,6 @@ export function entityGraphJsonLd() {
             "@type": "Organization",
             name: activity.replace(" 정회원", "")
           }))
-      },
-      {
-        "@type": ["Person", "Physician"],
-        "@id": "https://joint.new-standard.co.kr/doctor#former-clinician",
-        name: "이전 의료진 원장",
-        medicalSpecialty: "Orthopedic Surgery",
-        worksFor: { "@id": hospitalId }
       },
       {
         "@type": "MedicalProcedure",
