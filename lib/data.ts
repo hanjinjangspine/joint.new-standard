@@ -120,19 +120,6 @@ export const doctorSchedules = [
     }
   },
   {
-    name: "김동희 원장",
-    department: "정형외과",
-    schedule: {
-      monday: ["오전 진료", "오후 진료"],
-      tuesday: ["오전 진료", "오후 진료"],
-      wednesday: ["오전 진료", "오후 진료"],
-      thursday: ["오전 진료", "오후 진료"],
-      friday: ["오전 진료", "오후 진료"],
-      saturday: ["순환진료"],
-      sunday: ["휴진"]
-    }
-  },
-  {
     name: "곽재욱 원장",
     department: "소화기내과",
     schedule: {
