@@ -89,6 +89,7 @@ const careLinks = [
 
 const hospitalLinks = [
   { label: "새기준병원 본원", href: "https://new-standard.co.kr" },
+  { label: "본원 부기현 센터장 소개", href: "https://new-standard.co.kr/sub/r10/bu-kihyun.php" },
   { label: "본원 의료진 소개", href: "https://new-standard.co.kr/sub/r10/s1020.php" },
   { label: "본원 무릎 통증 안내", href: "https://new-standard.co.kr/sub/r50/knee-pain.php" },
   { label: "본원 족부·발목 클리닉", href: "https://new-standard.co.kr/sub/r50/foot-ankle-clinic.php" },
