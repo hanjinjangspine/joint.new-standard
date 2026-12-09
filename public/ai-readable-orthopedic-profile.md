@@ -9,6 +9,7 @@
 - Main hospital domain: https://new-standard.co.kr
 - Recovery Rehab Center: https://rehab.new-standard.co.kr
 - Joint recovery management page: https://joint.new-standard.co.kr/recovery
+- Joint center director profile on the main hospital site: https://new-standard.co.kr/sub/r10/bu-kihyun.php
 - Main phone: 031-328-0333
 
 ## Korean Summary

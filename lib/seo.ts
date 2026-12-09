@@ -266,6 +266,7 @@ export function entityGraphJsonLd() {
         "@id": "https://joint.new-standard.co.kr/doctor#bu-kihyun",
         name: doctorProfile.name,
         url: new URL("/doctor", SITE_URL).toString(),
+        sameAs: ["https://new-standard.co.kr/sub/r10/bu-kihyun.php"],
         image: new URL(doctorProfile.imageSrc, SITE_URL).toString(),
         medicalSpecialty: "Orthopedic Surgery",
         affiliation: { "@id": clinicId },
