@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import Link from "next/link";
 import EditorialPhoto from "@/components/EditorialPhoto";
 import type { EditorialMedia } from "@/lib/editorial-media";
@@ -12,9 +13,9 @@ export type CareArticleData = {
   sources: { title: string; href: string }[];
 };
 
-export default function CareArticle({ data }: { data: CareArticleData }) {
+export default function CareArticle({ data, background }: { data: CareArticleData; background: string }) {
   return <main className="care-article">
-    <section className="border-b border-line bg-calm px-5 py-12 sm:px-6 lg:py-16">
+    <section {...sectionBackground(background)} className="border-b border-line bg-calm px-5 py-12 sm:px-6 lg:py-16">
       <div className="mx-auto max-w-5xl">
         <Breadcrumb items={[{ label: data.title }]} />
         <p className="mt-7 text-sm font-bold text-brand-600">치료·회복 안내</p>

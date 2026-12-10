@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import Link from "next/link";
 import { ArrowRight, ClipboardCheck, Footprints, MapPinned, Stethoscope } from "lucide-react";
 
@@ -26,7 +27,7 @@ const introItems = [
 
 export default function CenterIntroSection() {
   return (
-    <section className="px-4 py-12 sm:px-6 lg:px-8">
+    <section {...sectionBackground("/home/consultation")} className="px-4 py-12 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-8 rounded-[28px] border border-brand-100 bg-white p-6 shadow-sm lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
           <div>

@@ -1,8 +1,9 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import { faqItems } from "@/lib/data";
 
 export default function FAQSection() {
   return (
-    <section className="px-4 py-16 sm:px-6 lg:px-8">
+    <section {...sectionBackground("/home/faq")} className="px-4 py-16 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="max-w-3xl">
           <p className="mb-3 text-sm font-bold uppercase text-brand-600">자주 묻는 질문</p>

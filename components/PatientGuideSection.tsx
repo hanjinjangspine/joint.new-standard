@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import Link from "next/link";
 import { ArrowRight, BookOpenText } from "lucide-react";
 import {
@@ -48,6 +49,7 @@ type PatientGuideSectionProps = {
   showAllLink?: boolean;
   tone?: "white" | "calm";
   compact?: boolean;
+  background?: string;
 };
 
 export default function PatientGuideSection({
@@ -56,12 +58,13 @@ export default function PatientGuideSection({
   description = "증상과 검사, 치료 선택과 회복 과정, 진료를 서둘러야 할 신호를 정리했습니다.",
   showAllLink = true,
   tone = "calm",
-  compact = false
+  compact = false,
+  background
 }: PatientGuideSectionProps) {
   const guides = getPatientGuides(guideIds);
 
   return (
-    <section className={`${tone === "calm" ? "bg-calm" : "bg-white"} px-4 py-16 sm:px-6 lg:px-8`}>
+    <section {...sectionBackground(background)} className={`${tone === "calm" ? "bg-calm" : "bg-white"} px-4 py-16 sm:px-6 lg:px-8`}>
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
