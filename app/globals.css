@@ -368,3 +368,60 @@ body .nsc-card-image > .ns-photo-ownership-badge{display:none!important;}
     content: none;
   }
 }
+
+/* Keep the artwork inside the page while it stays visible during a long scroll. */
+.page-background {
+  position: relative;
+  isolation: isolate;
+}
+
+.page-background__artwork {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background-color: #f8fafb;
+}
+
+.page-background__artwork::before {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: 100vh;
+  height: 100lvh;
+  content: "";
+  background:
+    linear-gradient(
+      to right,
+      rgb(246 249 251 / 79%),
+      rgb(248 251 252 / 88%) max(24px, calc(50% - 590px)),
+      rgb(248 251 252 / 86%) min(calc(100% - 24px), calc(50% + 590px)),
+      rgb(246 249 251 / 74%)
+    ),
+    var(--page-artwork) center / cover no-repeat;
+}
+
+@media (max-width: 767px) {
+  .page-background__artwork::before {
+    background-image:
+      linear-gradient(160deg, rgb(248 251 252 / 85%), rgb(248 251 252 / 91%) 72%),
+      var(--page-artwork);
+  }
+}
+
+@media screen and (forced-colors: none) and (prefers-contrast: no-preference) {
+  /* Only lighten full-width bands. Cards, alerts, CTAs and the hero keep their surfaces. */
+  .page-background > main > section.bg-calm:not([data-section-background]) {
+    background-color: rgb(248 250 251 / 24%);
+  }
+
+  .page-background > main > section.bg-white:not([data-section-background]) {
+    background-color: rgb(255 255 255 / 36%);
+  }
+}
+
+@media print, (forced-colors: active), (prefers-contrast: more) {
+  .page-background__artwork {
+    display: none;
+  }
+}

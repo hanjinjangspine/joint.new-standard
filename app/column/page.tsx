@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import type { Metadata } from "next";
 import ColumnCard from "@/components/ColumnCard";
 import CTASection from "@/components/CTASection";
@@ -28,7 +29,7 @@ export default function ColumnPage() {
   ];
 
   return (
-    <>
+    <PageBackground artwork="/column">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "새기준병원 관절칼럼 | 무릎·어깨·족부·발목 치료정보",
@@ -100,6 +101,6 @@ export default function ColumnPage() {
 
         <CTASection />
       </main>
-    </>
+    </PageBackground>
   );
 }
