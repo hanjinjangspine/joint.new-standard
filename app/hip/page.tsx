@@ -28,6 +28,7 @@ export default function HipPage() {
         })}
       />
       <PageHero
+        background="/hip"
         eyebrow={page.eyebrow}
         title={page.title}
         description={page.description}

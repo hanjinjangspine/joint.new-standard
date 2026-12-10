@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import SectionTitle from "@/components/SectionTitle";
 import SpecialtyCard from "@/components/SpecialtyCard";
 
@@ -53,7 +54,7 @@ const specialtyCards = [
 
 export default function SpecialtyGrid() {
   return (
-    <section className="bg-[#FCFDFD] px-4 py-9 sm:px-6 lg:px-8 lg:py-10">
+    <section {...sectionBackground("/home/specialties")} className="bg-[#FCFDFD] px-4 py-9 sm:px-6 lg:px-8 lg:py-10">
       <div className="mx-auto max-w-7xl">
         <SectionTitle
           eyebrow="아픈 부위로 찾기"

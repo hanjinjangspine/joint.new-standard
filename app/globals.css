@@ -333,3 +333,38 @@ body :is(main,#contents,#container) .nsc-image-note.nsc-image-note{position:abso
 
 
 body .nsc-card-image > .ns-photo-ownership-badge{display:none!important;}
+
+/* Decorative artwork fades into the section and keeps the copy on the base surface. */
+[data-section-background] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-section-background]::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 max(24%, calc(100% - 1080px));
+  content: "";
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgb(248 251 252 / 92%), transparent 58%),
+    var(--section-artwork) center 46% / cover no-repeat;
+  mask-image: linear-gradient(to right, transparent 12%, rgb(0 0 0 / 38%) 68%, #000 100%);
+  opacity: .55;
+}
+
+@media (max-width: 1023px) {
+  [data-section-background]::before {
+    inset: 0 0 auto;
+    height: min(100%, 345px);
+    background: var(--section-artwork) center 40% / cover no-repeat;
+    mask-image: linear-gradient(210deg, #000 0%, rgb(0 0 0 / 65%) 33%, transparent 80%);
+    opacity: .21;
+  }
+}
+
+@media print, (forced-colors: active) {
+  [data-section-background]::before {
+    content: none;
+  }
+}

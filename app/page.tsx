@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -31,6 +32,7 @@ export default function HomePage() {
       <CenterIntroSection />
 
       <PatientGuideSection
+        background="/home/guides"
         guideIds={["11", "21", "20"]}
         compact
         title="진료실의 설명을 다시 읽는 질환 안내"
@@ -38,7 +40,7 @@ export default function HomePage() {
         tone="white"
       />
 
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
+      <section {...sectionBackground("/home/care-links")} className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl rounded-[28px] border border-brand-100 bg-white p-6 shadow-sm sm:p-8">
           <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
             <SectionTitle

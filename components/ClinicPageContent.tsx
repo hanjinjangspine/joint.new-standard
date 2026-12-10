@@ -13,6 +13,7 @@ export default function ClinicPageContent({ page }: ClinicPageContentProps) {
   return (
     <>
       <PageHero
+        background={`/${page.slug}`}
         eyebrow={page.eyebrow}
         title={page.title}
         description={page.description}

@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -159,7 +160,7 @@ export default async function PatientGuideDetailPage({ params }: PageProps) {
     <>
       <SEOJsonLd data={guideJsonLd(guide)} />
       <main>
-        <section className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <section {...sectionBackground(`/patient-guides/${guide.slug}`)} className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
           <div className="nsh-responsive-hero__grid mx-auto grid items-center">
             <div className="nsh-responsive-hero__copy">
               <Breadcrumb items={[{ label: "질환별 안내", href: "/patient-guides" }, { label: guide.title }]} />

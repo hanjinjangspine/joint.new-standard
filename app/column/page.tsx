@@ -38,6 +38,7 @@ export default function ColumnPage() {
         })}
       />
       <PageHero
+        background="/column"
         eyebrow="관절 건강칼럼"
         title="새기준병원 관절칼럼"
         description="무릎·어깨·족부·발목 통증을 이해하고 상담 전 확인하면 좋은 내용을 과장 없이 정리합니다."

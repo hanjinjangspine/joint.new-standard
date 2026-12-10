@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import Image from "next/image";
 import Link from "next/link";
 import { CalendarCheck, ExternalLink, MapPin } from "lucide-react";
@@ -34,7 +35,7 @@ const heroActions = [
 
 export default function HeroSection() {
   return (
-    <section className="nsh-responsive-hero bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_50%,#FFFFFF_100%)] px-4 py-5 sm:px-6 lg:px-8 lg:py-8">
+    <section {...sectionBackground("/home/hero")} className="nsh-responsive-hero bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_50%,#FFFFFF_100%)] px-4 py-5 sm:px-6 lg:px-8 lg:py-8">
       <div className="nsh-responsive-hero__grid mx-auto grid items-center">
         <div className="nsh-responsive-hero__copy max-w-3xl">
           <p className="mb-4 text-xs font-extrabold uppercase tracking-[0.12em] text-brand-700">

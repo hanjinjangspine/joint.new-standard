@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import EditorialPhoto from "@/components/EditorialPhoto";
@@ -79,7 +80,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
           path: `/column/${column.slug}`
         })}
       />
-      <header className="border-b border-line bg-calm px-5 py-10 sm:px-6 sm:py-14">
+      <header {...sectionBackground(`/column/${column.slug}`)} className="border-b border-line bg-calm px-5 py-10 sm:px-6 sm:py-14">
         <div className="mx-auto max-w-[720px]">
           <Breadcrumb items={[{ label: "관절칼럼", href: "/column" }, { label: column.title }]} />
           <p className="mt-7 text-sm font-bold text-brand-600">{column.category} 칼럼 · {column.readingTime}</p>
