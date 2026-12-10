@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -51,7 +52,7 @@ export default function PatientGuidesPage() {
         })}
       />
       <main>
-        <section className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-9 sm:px-6 lg:px-8 lg:py-12">
+        <section {...sectionBackground("/patient-guides")} className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-9 sm:px-6 lg:px-8 lg:py-12">
           <div className="nsh-responsive-hero__grid mx-auto grid items-center">
             <div className="nsh-responsive-hero__copy">
               <Breadcrumb items={[{ label: "질환별 안내" }]} />

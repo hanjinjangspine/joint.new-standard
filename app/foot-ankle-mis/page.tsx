@@ -1,3 +1,4 @@
+import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -138,7 +139,7 @@ export default function FootAnkleMisPage() {
           path: "/foot-ankle-mis"
         })}
       />
-      <section className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+      <section {...sectionBackground("/foot-ankle-mis")} className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
         <div className="nsh-responsive-hero__grid mx-auto grid items-center">
           <div className="nsh-responsive-hero__copy">
             <Breadcrumb items={[{ label: "최소침습 족부·발목 수술 판단" }]} />

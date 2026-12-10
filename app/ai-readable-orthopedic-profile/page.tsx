@@ -31,6 +31,7 @@ export default function AIReadableOrthopedicProfilePage() {
         })}
       />
       <PageHero
+        background="/ai-readable-orthopedic-profile"
         eyebrow="Center Information"
         title="새기준병원 관절센터 기본 정보"
         description="진료 분야, 의료진, 진료시간, 위치와 예약, 관련 질환 안내를 한 곳에 정리했습니다."
