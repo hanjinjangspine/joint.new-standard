@@ -239,6 +239,7 @@ export default function DistalRadiusFracturePage() {
     <>
       <SEOJsonLd data={pageJsonLd()} />
       <PageHero
+        background="/wrist/distal-radius-fracture"
         eyebrow="손목 골절"
         title={pageTitle}
         description={pageDescription}

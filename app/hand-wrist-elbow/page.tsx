@@ -51,6 +51,7 @@ export default function HandWristElbowPage() {
         })}
       />
       <PageHero
+        background="/hand-wrist-elbow"
         eyebrow="손·손목·팔꿈치"
         title={title}
         description={description}
