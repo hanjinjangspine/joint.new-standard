@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
@@ -126,7 +127,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function KneePage() {
   return (
-    <>
+    <PageBackground artwork="/knee">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "용인 무릎통증 진료 | 관절염·연골판·십자인대 | 새기준병원",
@@ -446,6 +447,6 @@ export default function KneePage() {
           <p>일반적인 질환 이해를 위한 참고자료이며, 개인의 치료 선택은 진찰 결과와 담당 의료진의 설명을 기준으로 합니다.</p>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

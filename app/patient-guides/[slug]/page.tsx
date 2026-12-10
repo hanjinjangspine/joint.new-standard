@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
@@ -135,6 +136,7 @@ function BulletList({ items }: { items: string[] }) {
 export default async function PatientGuideDetailPage({ params }: PageProps) {
   const guide = getPatientGuide((await params).slug);
   if (!guide) notFound();
+  const background = `/patient-guides/${guide.slug}`;
   const allIllustrations = getPatientGuideIllustrations(guide.slug);
   const heroIllustration = allIllustrations.find((illustration) => illustration.placement === "overview");
   const symptomHero = guide.slug === "tennis-elbow" ? editorialMedia.elbow : undefined;
@@ -157,10 +159,10 @@ export default async function PatientGuideDetailPage({ params }: PageProps) {
   const [reviewedYear, reviewedMonth, reviewedDay] = reviewedAt.split("-");
 
   return (
-    <>
+    <PageBackground artwork={background}>
       <SEOJsonLd data={guideJsonLd(guide)} />
       <main>
-        <section {...sectionBackground(`/patient-guides/${guide.slug}`)} className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <section {...sectionBackground(background)} className="nsh-responsive-hero border-b border-line bg-[linear-gradient(135deg,#F8FAFB_0%,#EEF4F7_58%,#FFFFFF_100%)] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
           <div className="nsh-responsive-hero__grid mx-auto grid items-center">
             <div className="nsh-responsive-hero__copy">
               <Breadcrumb items={[{ label: "질환별 안내", href: "/patient-guides" }, { label: guide.title }]} />
@@ -466,6 +468,6 @@ export default async function PatientGuideDetailPage({ params }: PageProps) {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import type { Metadata } from "next";
 import AIReadableProfileSection from "@/components/AIReadableProfileSection";
 import CTASection from "@/components/CTASection";
@@ -21,7 +22,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function AIReadableOrthopedicProfilePage() {
   return (
-    <>
+    <PageBackground artwork="/ai-readable-orthopedic-profile">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "관절센터 기본 정보 | 새기준병원 관절센터",
@@ -119,6 +120,6 @@ export default function AIReadableOrthopedicProfilePage() {
         <AIReadableProfileSection />
         <CTASection />
       </main>
-    </>
+    </PageBackground>
   );
 }

@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -63,6 +64,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
   if (!column) {
     notFound();
   }
+  const background = `/column/${column.slug}`;
   const categoryLink = categoryLinks[column.category];
   const guidance = columnGuidance[column.slug];
   const sections = [...column.sections, ...(guidance?.sections ?? [])];
@@ -72,7 +74,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
   const [reviewYear, reviewMonth, reviewDay] = jointMedicalReview.reviewedAt.split("-");
 
   return (
-    <>
+    <PageBackground artwork={background}>
       <SEOJsonLd
         data={webPageJsonLd({
           title: `${column.title} | 새기준병원 관절칼럼`,
@@ -80,7 +82,7 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
           path: `/column/${column.slug}`
         })}
       />
-      <header {...sectionBackground(`/column/${column.slug}`)} className="border-b border-line bg-calm px-5 py-10 sm:px-6 sm:py-14">
+      <header {...sectionBackground(background)} className="border-b border-line bg-calm px-5 py-10 sm:px-6 sm:py-14">
         <div className="mx-auto max-w-[720px]">
           <Breadcrumb items={[{ label: "관절칼럼", href: "/column" }, { label: column.title }]} />
           <p className="mt-7 text-sm font-bold text-brand-600">{column.category} 칼럼 · {column.readingTime}</p>
@@ -180,6 +182,6 @@ export default async function ColumnDetailPage({ params }: ColumnDetailPageProps
           description="증상, 진찰 소견과 필요한 검사 결과를 바탕으로 치료 순서를 설명합니다."
         />
       </main>
-    </>
+    </PageBackground>
   );
 }
