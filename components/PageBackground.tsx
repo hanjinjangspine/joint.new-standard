@@ -11,9 +11,14 @@ export default function PageBackground({ artwork, children }: PageBackgroundProp
   if (!image) return children;
 
   return (
-    <div className="page-background" data-page-background={artwork} style={{ "--page-artwork": image } as CSSProperties}>
-      <div aria-hidden="true" className="page-background__artwork" />
+    <>
       {children}
-    </div>
+      <div
+        aria-hidden="true"
+        className="page-background__artwork"
+        data-page-background={artwork}
+        style={{ "--page-artwork": image } as CSSProperties}
+      />
+    </>
   );
 }
