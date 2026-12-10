@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
@@ -127,7 +128,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function FootAnklePage() {
   return (
-    <>
+    <PageBackground artwork="/foot-ankle">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "족부·발목 통증 진료 | 새기준병원 관절센터",
@@ -418,6 +419,6 @@ export default function FootAnklePage() {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

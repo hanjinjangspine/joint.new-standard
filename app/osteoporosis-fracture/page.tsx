@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import type { Metadata } from "next";
 import ClinicPageContent from "@/components/ClinicPageContent";
 import SEOJsonLd from "@/components/SEOJsonLd";
@@ -15,7 +16,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function OsteoporosisFracturePage() {
   return (
-    <>
+    <PageBackground artwork="/osteoporosis-fracture">
       <SEOJsonLd
         data={webPageJsonLd({
           title: page.seoTitle,
@@ -24,6 +25,6 @@ export default function OsteoporosisFracturePage() {
         })}
       />
       <ClinicPageContent page={page} />
-    </>
+    </PageBackground>
   );
 }

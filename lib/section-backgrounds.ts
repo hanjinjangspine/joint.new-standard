@@ -70,11 +70,18 @@ const sectionArtwork = new Set([
   "/wrist/distal-radius-fracture",
 ]);
 
+export function getSectionArtwork(key?: string) {
+  if (!key || !sectionArtwork.has(key)) return undefined;
+
+  return `url("/images/section-backgrounds${key}.webp")`;
+}
+
 export function sectionBackground(key?: string) {
-  if (!key || !sectionArtwork.has(key)) return {};
+  const artwork = getSectionArtwork(key);
+  if (!artwork) return {};
 
   return {
     "data-section-background": key,
-    style: { "--section-artwork": `url("/images/section-backgrounds${key}.webp")` } as CSSProperties
+    style: { "--section-artwork": artwork } as CSSProperties
   };
 }
