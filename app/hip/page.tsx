@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -19,7 +20,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function HipPage() {
   return (
-    <>
+    <PageBackground artwork="/hip">
       <SEOJsonLd
         data={webPageJsonLd({
           title: page.seoTitle,
@@ -102,6 +103,6 @@ export default function HipPage() {
         <section className="border-t border-line px-5 py-8 sm:px-6"><div className="mx-auto max-w-7xl"><h2 className="text-lg font-bold text-ink">참고자료</h2><a className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-brand-700 underline underline-offset-4" href="https://www.nhs.uk/symptoms/hip-pain/" target="_blank" rel="noopener noreferrer">NHS — Hip pain in adults (새 창)</a><p className="mt-2 text-sm leading-6 text-muted">일반적인 증상과 빠른 진료가 필요한 신호에 관한 자료이며 개인별 진단을 대신하지 않습니다.</p></div></section>
         <CTASection title="고관절 통증이나 보행 불편이 지속된다면 원인과 현재 관절 상태를 먼저 확인하세요." />
       </main>
-    </>
+    </PageBackground>
   );
 }

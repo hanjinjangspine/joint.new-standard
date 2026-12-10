@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
@@ -129,7 +130,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function MinimallyInvasiveSurgeryPage() {
   return (
-    <>
+    <PageBackground artwork="/minimally-invasive-surgery">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "용인 무릎수술 판단 | 관절내시경·인공관절 치료 기준 | 새기준병원",
@@ -385,6 +386,6 @@ export default function MinimallyInvasiveSurgeryPage() {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

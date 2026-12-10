@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -167,7 +168,7 @@ function faqJsonLd() {
 
 export default function DoctorPage() {
   return (
-    <>
+    <PageBackground artwork="/doctor">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "부기현 원장 | 새기준병원 관절센터",
@@ -483,6 +484,6 @@ export default function DoctorPage() {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

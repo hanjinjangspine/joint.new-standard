@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -236,7 +237,7 @@ function pageJsonLd() {
 
 export default function DistalRadiusFracturePage() {
   return (
-    <>
+    <PageBackground artwork="/wrist/distal-radius-fracture">
       <SEOJsonLd data={pageJsonLd()} />
       <PageHero
         background="/wrist/distal-radius-fracture"
@@ -607,6 +608,6 @@ export default function DistalRadiusFracturePage() {
           description="새기준병원 관절센터는 손목 골절에서 X-ray, 필요 시 CT, 손목 정렬, 통증 양상, 신경·힘줄 상태를 함께 확인해 보존치료와 수술적 고정 가능성을 상담합니다."
         />
       </main>
-    </>
+    </PageBackground>
   );
 }

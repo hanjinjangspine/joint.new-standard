@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -42,7 +43,7 @@ const symptomCards = [
 
 export default function HandWristElbowPage() {
   return (
-    <>
+    <PageBackground artwork="/hand-wrist-elbow">
       <SEOJsonLd
         data={webPageJsonLd({
           title: `${title} | 새기준병원 관절센터`,
@@ -123,6 +124,6 @@ export default function HandWristElbowPage() {
           description="증상이 시작된 시기와 불편한 동작, 이전 검사와 치료 반응을 함께 확인하면 진료에 도움이 됩니다."
         />
       </main>
-    </>
+    </PageBackground>
   );
 }

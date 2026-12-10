@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import { editorialMedia } from "@/lib/editorial-media";
 import type { Metadata } from "next";
@@ -127,7 +128,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function ShoulderPage() {
   return (
-    <>
+    <PageBackground artwork="/shoulder">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "용인 어깨통증 진료 | 회전근개·오십견 | 새기준병원",
@@ -416,6 +417,6 @@ export default function ShoulderPage() {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }

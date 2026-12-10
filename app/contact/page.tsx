@@ -1,3 +1,4 @@
+import PageBackground from "@/components/PageBackground";
 import { sectionBackground } from "@/lib/section-backgrounds";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -120,7 +121,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function ContactPage() {
   return (
-    <>
+    <PageBackground artwork="/contact">
       <SEOJsonLd
         data={webPageJsonLd({
           title: "관절센터 진료 상담·오시는 길 | 새기준병원 관절센터",
@@ -321,6 +322,6 @@ export default function ContactPage() {
           </div>
         </section>
       </main>
-    </>
+    </PageBackground>
   );
 }
