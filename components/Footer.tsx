@@ -91,6 +91,13 @@ export default function Footer() {
               );
             })}
           </nav>
+          <a
+            href="https://new-standard.co.kr/sub/r10/hong-hyunjin.php#letter"
+            className="mt-5 block border-t border-white/20 pt-4 text-sm leading-6 text-white hover:underline focus-visible:underline"
+          >
+            <span className="block font-semibold text-[#AEE7DE]">본원 척추센터 · 홍현진 부병원장의 편지</span>
+            제가 여기 있습니다 <span aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs text-brand-100">
