@@ -12,7 +12,7 @@ import {
   Stethoscope
 } from "lucide-react";
 import Breadcrumb from "@/components/Breadcrumb";
-import ResponsiveHeroMedia from "@/components/ResponsiveHeroMedia";
+import DoctorPortrait from "@/components/DoctorPortrait";
 import SEOJsonLd from "@/components/SEOJsonLd";
 import { SITE_URL } from "@/lib/data";
 import { createMetadata, webPageJsonLd } from "@/lib/seo";
@@ -215,13 +215,7 @@ export default function DoctorPage() {
             </div>
           </div>
           <div className="nsh-responsive-hero__media-column">
-            <ResponsiveHeroMedia
-              src="/images/doctors/bu-kihyun-profile.jpg"
-              alt="새기준병원 관절센터 부기현 원장"
-              width={1600}
-              height={2000}
-              priority
-            />
+            <DoctorPortrait priority />
             <aside className="hidden rounded-2xl border border-brand-100 bg-white p-5 shadow-card sm:block">
             <p className="text-sm font-extrabold text-brand-600">진료 분야</p>
             <div className="mt-4 flex flex-wrap gap-2">

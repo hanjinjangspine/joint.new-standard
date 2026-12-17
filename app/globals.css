@@ -432,3 +432,60 @@ body .nsc-card-image > .ns-photo-ownership-badge{display:none!important;}
     display: none;
   }
 }
+
+/* 의료진 소개 사진은 본원의 민트 배경과 공식 로고를 공유한다. */
+.staff-photo {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse 67% 120% at 1% -21%, transparent 99.6%, #fff9 99.8%, #fff9 100%, transparent 100.2%),
+    radial-gradient(ellipse 65% 115% at 0 -23%, #ffffff78 72%, #ffffffad 99.7%, transparent 100%),
+    radial-gradient(ellipse 70% 123% at 1% -15%, transparent 95%, #ffffff40 99.8%, transparent 100%),
+    radial-gradient(ellipse 41% 99% at 75% 16%, #e4f9ff 0%, transparent 89%),
+    linear-gradient(130deg, #bdf4e6 0%, #f5fffb 32%, #9edfd7 61%, #54b8b1 100%);
+}
+.staff-photo::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 7%;
+  top: 30%;
+  width: 38%;
+  height: 30%;
+  background: url("/brand/newstandard-logo-horizontal.png") left center / contain no-repeat;
+  pointer-events: none;
+}
+.staff-photo > img {
+  position: absolute;
+  top: 2%;
+  right: 6%;
+  width: auto;
+  height: 128%;
+  max-width: none;
+  filter: drop-shadow(0 5px 9px rgb(14 85 85 / 13%));
+}
+.staff-photo > .photo-ownership-badge {
+  right: auto;
+  left: 2.5%;
+  bottom: 4%;
+  max-width: 46%;
+  padding: 2px 4px;
+  background: rgb(255 255 255 / 85%);
+  color: #305f5c;
+  font-size: clamp(8px, 0.7vw, 10px);
+  text-shadow: none;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+.nsh-responsive-hero__media-column .staff-photo {
+  aspect-ratio: 4 / 3;
+}
+.nsh-responsive-hero__media-column .staff-photo > img {
+  height: 103%;
+  right: 5%;
+}

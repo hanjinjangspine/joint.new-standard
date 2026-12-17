@@ -1,4 +1,4 @@
-import Image from "next/image";
+import DoctorPortrait from "@/components/DoctorPortrait";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTAButtons from "@/components/CTAButtons";
 import { doctorProfile, hospitalInfo } from "@/lib/data";
@@ -10,16 +10,7 @@ export default function DoctorHero() {
         <Breadcrumb items={[{ label: "의료진" }]} />
         <div className="mt-8 grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:items-center">
           <div className="mx-auto w-full max-w-[420px] rounded-[28px] border border-brand-100 bg-white p-4 shadow-card sm:p-6">
-            <div className="overflow-hidden rounded-2xl bg-brand-50">
-              <Image
-                src={doctorProfile.imageSrc}
-                alt={doctorProfile.imageAlt}
-                width={680}
-                height={880}
-                priority
-                className="mx-auto h-auto max-h-[680px] w-full object-contain object-top"
-              />
-            </div>
+            <DoctorPortrait priority />
           </div>
 
           <div>
