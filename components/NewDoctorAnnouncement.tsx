@@ -1,4 +1,4 @@
-import Image from "next/image";
+import DoctorPortrait from "@/components/DoctorPortrait";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -27,14 +27,8 @@ export default function NewDoctorAnnouncement() {
             <ArrowRight aria-hidden="true" size={18} />
           </Link>
         </div>
-        <div className="flex items-end justify-center self-stretch bg-white/40 px-8 pt-8 lg:px-12 lg:pt-12">
-          <Image
-            src="/images/doctors/bu-kihyun-profile.jpg"
-            alt="새기준병원 관절센터 부기현 원장"
-            width={1600}
-            height={2000}
-            className="h-auto max-h-[520px] w-full max-w-[420px] object-contain object-bottom"
-          />
+        <div className="mx-auto w-full max-w-xl px-5 pb-6 sm:px-8 sm:pb-8 lg:py-8">
+          <DoctorPortrait />
         </div>
       </div>
     </section>

@@ -1,5 +1,5 @@
 import { sectionBackground } from "@/lib/section-backgrounds";
-import Image from "next/image";
+import DoctorPortrait from "@/components/DoctorPortrait";
 import Link from "next/link";
 import { CalendarCheck, ExternalLink, MapPin } from "lucide-react";
 import { doctorProfile } from "@/lib/data";
@@ -78,17 +78,7 @@ export default function HeroSection() {
 
         <div className="nsh-responsive-hero__media-column relative mx-auto w-full max-w-[560px] lg:ml-auto">
           <div className="mx-auto w-full max-w-[420px] rounded-[26px] border border-brand-100 bg-white p-4 shadow-card sm:p-5">
-            <div className="relative overflow-hidden rounded-2xl bg-brand-50">
-              <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-white to-transparent" />
-              <Image
-                src={doctorProfile.imageSrc}
-                alt={doctorProfile.imageAlt}
-                width={680}
-                height={880}
-                priority
-                className="relative mx-auto h-auto max-h-[400px] w-full object-contain object-top"
-              />
-            </div>
+            <DoctorPortrait priority />
             <div className="mt-3">
               <p className="text-lg font-extrabold text-ink sm:text-xl">{doctorProfile.name}</p>
               <p className="mt-1 text-sm font-bold text-brand-700 sm:text-base">{doctorProfile.title}</p>
